@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Patient booking | QueueLess</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/user.css"></head>
+<body><header class="topbar"><div class="wrap topbar-inner"><a class="brand brand-light" href="index.html"><span class="brand-mark">Q</span><span>QueueLess<small>CITYCARE HOSPITAL</small></span></a><div class="top-links"><a href="index.html">Home</a><a href="display.html">Live queue</a><button class="lang-btn" id="langToggle">ಕನ್ನಡ</button></div></div></header>
+<main class="wrap page-grid">
+  <section class="page-intro"><div class="eyebrow">PATIENT PORTAL</div><h1>Plan your visit.<br><em>Keep your day moving.</em></h1><p>Reserve a queue token for the department you need. Please arrive within your token's validity window.</p><div class="notice"><b>Emergency?</b> Do not book a routine token. Please go directly to the hospital emergency department or contact hospital staff.</div></section>
+  <section class="panel booking-panel"><div class="panel-head"><div><span class="step-label">01 / BOOK YOUR VISIT</span><h2>Get a queue token</h2></div><span class="panel-icon">＋</span></div>
+    <form id="bookingForm">
+      <label for="patientName">Patient name <span class="optional">Optional for demo</span></label><input id="patientName" maxlength="50" placeholder="Enter name (optional)">
+      <label for="department">Select department</label><select id="department" required></select>
+      <div class="field-row"><div><label for="visitDate">Visit date</label><input id="visitDate" type="date" required></div><div><label for="timeSlot">Available time slot</label><select id="timeSlot" required></select></div></div>
+      <div class="department-info" id="departmentInfo"></div>
+      <button class="btn btn-primary btn-full" type="submit">Confirm and generate token <span>→</span></button>
+      <p class="form-foot">Demo only: avoid entering sensitive medical or identity information.</p>
+    </form>
+  </section>
+  <section class="panel token-panel" id="tokenPanel"><div class="empty-state"><div class="empty-icon">◷</div><h3>Your token will appear here</h3><p>After booking, you'll see the token number, validity window, location and live queue status.</p></div></section>
+  <section class="panel recent-panel"><div class="panel-head"><div><span class="step-label">YOUR ACTIVITY</span><h2>Recent tokens</h2></div><button class="text-btn" id="refreshTokens">Refresh ↻</button></div><div id="recentTokens" class="recent-list"></div></section>
+</main><footer class="footer wrap"><span>QueueLess · CityCare Hospital demo</span><span>For demonstration only · Not a real appointment</span></footer>
+<script src="js/common.js"></script><script src="js/user.js"></script></body></html>
