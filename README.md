@@ -1,35 +1,99 @@
-# QueueLess – CityCare Hospital MVP
+# QueueLess – Hospital Queue Management System
 
-A responsive front-end demonstration of a hospital queue and time-slot token system.
+**QueueLess** is a responsive, web-based hospital queue management system designed to simplify patient token booking, reduce waiting-room confusion, and help hospital staff manage patient queues efficiently.
 
-## Features in this prototype
-- Patient token booking by department, date and time slot
-- Configurable operating hours, slot length, grace period and slot capacity
-- Department service duration and floor/counter configuration
-- Token states: Waiting, Serving, Completed, Expired and No-show
-- Admin queue controls and daily overview
-- Separate live waiting-room display
-- Responsive layouts for mobile and desktop
-- Same-browser live updates using the browser storage event
+The system allows patients to book department-wise tokens for available time slots while providing hospital staff with tools to manage queues and monitor patient flow.
 
-## Run locally
-1. Extract the ZIP.
-2. Open the folder in VS Code.
-3. Install/enable the Live Server extension if needed.
-4. Right-click `index.html` and choose **Open with Live Server**.
-5. Open Patient Portal, Staff Console and Queue Display from the navigation.
+## Project Overview
 
-Keep all pages on the same origin (same host and port), for example `http://127.0.0.1:5500`.
+Traditional hospital queues can lead to long waiting times, overcrowding, and difficulty tracking patient appointments. QueueLess aims to make this process more organized through a digital token and time-slot management system.
 
-## Demo workflow
-1. Open Patient Portal and book a token for a department and future/current slot.
-2. Open Staff Console. Select that department.
-3. When the slot start time is reached, staff can call the next token.
-4. Complete the active token or mark it as no-show.
-5. Open Queue Display to see the current and upcoming tokens.
-6. Change operating hours, slot length, grace period, capacity, service duration or counter location in Service Settings.
+## Key Features
 
-## Important limitations
-This is a local browser prototype. Data is stored in LocalStorage and is not shared between different devices, browsers, or user profiles. It has no secure staff authentication, server-side validation, database backups, real QR verification, SMS/WhatsApp notifications, payment integration, or hospital-system integration. It must not be used to manage real patients or emergency care.
+### Patient Portal
+- Book tokens by selecting a hospital department, date, and time slot.
+- View token number and booking details.
+- Check estimated waiting time.
+- View department floor and counter information.
+- Time-slot availability based on configured capacity.
 
-For a funded/production deployment, add a backend API and database, role-based authentication, audit logs, server-side slot locking and expiry, secure hosting, privacy/security review, accessibility testing, monitoring, backup and hospital workflow validation. Do not store diagnoses or medical records in this prototype.
+### Staff Admin Dashboard
+- View daily queue statistics.
+- Monitor waiting, serving, completed, expired, and no-show tokens.
+- Call the next patient.
+- Mark tokens as completed or no-show.
+- Configure department operating hours and service settings.
+- Manage slot duration, grace period, capacity, and service duration.
+
+### Live Queue Display
+- Display the currently serving token.
+- Show upcoming patient tokens.
+- Organize queue information department-wise.
+- Update queue information across browser tabs.
+
+## Technologies Used
+
+| Technology | Purpose |
+|---|---|
+| HTML5 | Webpage structure |
+| CSS3 | Styling and responsive design |
+| JavaScript | Application logic and queue management |
+| LocalStorage | Browser-based data storage |
+| VS Code | Development environment |
+| Git & GitHub | Version control and project hosting |
+
+## Project Structure
+
+```text
+QueueLess/
+│
+├── index.html
+├── user.html
+├── admin.html
+├── display.html
+├── README.md
+│
+├── css/
+│   ├── style.css
+│   ├── user.css
+│   └── admin.css
+│
+└── js/
+    ├── common.js
+    ├── user.js
+    ├── admin.js
+    └── display.js
+```
+
+## How to Run the Project
+
+1. Clone this repository:
+
+   ```bash
+   git clone https://github.com/likitha0403/QueueLess.git
+   ```
+
+2. Open the project folder in Visual Studio Code.
+
+3. Install the **Live Server** extension if it is not already installed.
+
+4. Open `index.html`.
+
+5. Right-click and select **Open with Live Server**.
+
+6. Navigate through the application to access the Patient Portal, Staff Console, and Queue Display.
+
+Keep all application pages on the same origin (same host and port) for browser-based data synchronization.
+
+
+
+## Current Implementation
+
+- Front-end web application.
+- Browser-based LocalStorage data persistence.
+- Same-browser, cross-tab updates using the browser storage event.
+- Configurable department and time-slot settings.
+- Responsive interface for desktop and mobile devices.
+
+
+
